@@ -50,6 +50,10 @@ Currently Listening To:
    <th>Description</th>
   </tr>
   <tr>
+   <td><a href="http://revuecon.com/" target="_blank"><strong>Revuecon</strong></a></td>
+   <td>Creator of Revuecon, a community driven concert review platform where passionate music lovers discover artists and share live show experiences. Built with React, Next.js, and Supabase.
+</td>
+  <tr>
    <td><a href="http://michellenguyen.vercel.app/" target="_blank"><strong>Personal Portfolio</strong></a></td>
    <td>A custom-built portfolio site to showcase my work, skills, and creative projects. Designed with a clean aesthetic and responsive layout.
 </td>
@@ -94,6 +98,9 @@ Currently Listening To:
 <a href="https://react.dev/" target="_blank">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" width="40" height="40"/>
 </a>
+<a href="https://nextjs.org/" target="_blank">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" alt="Next.js" width="40" height="40" />
+</a>  
 <a href="https://www.djangoproject.com/" target="_blank">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" alt="Django" width="40" height="40"/>
 </a>
@@ -126,12 +133,15 @@ Currently Listening To:
   <a href="https://www.postgresql.org/" target="_blank">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40"/>
   </a>
+  <a href="https://supabase.com/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" alt="Supabase" width="40" height="40"/>
+  </a>
 </p>
 
 ### Cloud & Hosting Services:
 <p align="left">
   <a href="https://aws.amazon.com/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/>
   </a>
   <a href="https://cloud.google.com/" target="_blank">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" width="40" height="40"/>
