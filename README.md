@@ -185,7 +185,7 @@ Currently Listening To:
 
 
 <a href="https://github.com/Michyelle/Michyelle/raw/main/MichelleNguyenResume.pdf" target="_blank">
-  <img src="https://img.shields.io/badge/Resume-Download-ffe4e1?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=b79ea1" alt="Resume Badge"/>
+  <img src="https://img.shields.io/badge/Resume-Download-ffe4e1?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=b79ea1" alt="Michelle's Resume"/>
 </a>
 
 
