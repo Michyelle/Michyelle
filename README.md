@@ -8,10 +8,8 @@
 
 <br>
 Currently Listening To:
-<a href="https://github.com/kittinan/spotify-github-profile">
 <br>
-<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=1229106751&cover_image=true&theme=novatorem&show_offline=true&background_color=000000&interchange=false&bar_color=ffe4e1&bar_color_cover=false" alt="spotify-github-profile" />
-</a>
+<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=1229106751&cover_image=true&theme=spotify-embed&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color_cover=false&bar_color=ffe4e1&mode=light" alt="spotify-player" />
 </div>
 
 <a href="https://github.com/Michyelle" target="_blank">
@@ -183,7 +181,7 @@ Currently Listening To:
 
 ### Employer?
 > [!IMPORTANT]  
-📄 [View My Resume](https://drive.google.com/file/d/19HOSSc79LMRpu18SSXuRAwMFy_ffz8jw/view?usp=sharing)
+📄 [View My Resume](https://drive.google.com/file/d/13VWj6Wtd7dBhoLbcroIweavMaPJ2x11A/view?usp=sharing)
 
 
 <a href="https://github.com/Michyelle/Michyelle/raw/main/MichelleNguyenResume.pdf" target="_blank">
