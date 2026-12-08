@@ -181,7 +181,7 @@ Currently Listening To:
 
 ### Employer?
 > [!IMPORTANT]  
-📄 [View My Resume](https://drive.google.com/file/d/13VWj6Wtd7dBhoLbcroIweavMaPJ2x11A/view?usp=sharing)
+> 📄 <a href="https://drive.google.com/file/d/13VWj6Wtd7dBhoLbcroIweavMaPJ2x11A/view?usp=sharing" target="_blank">View My Resume</a>
 
 
 <a href="https://github.com/Michyelle/Michyelle/raw/main/MichelleNguyenResume.pdf" target="_blank">
